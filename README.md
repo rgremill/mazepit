@@ -20,6 +20,10 @@ A vertically scrolling maze game for the Atari 2600, in 4K. Climb out of the pit
 ![Climbing the last maze of a pit](images/mazepit-gameplay.png)
 ![Out of the pit](images/mazepit-pit-exit.png)
 
+## Manual
+
+The full instructions are in [manual/mazepit-manual.pdf](manual/mazepit-manual.pdf) (or read them [as a web page](manual/mazepit-manual.md)).
+
 ## Controls
 
 | Control | Does |
