@@ -53,3 +53,7 @@ Designed by Robert Gremillion.
 Made with AI assistance (Claude, by Anthropic). It wrote and optimized the 6502 code, designed the maze generator, and built the tools for testing, debugging, timing and fairness checks.
 
 The source code is not part of this repository.
+
+## License
+
+Free to play, share and hack, not to sell: [CC BY-NC-SA 4.0](LICENSE.md). For cartridges or any other commercial use, contact Robert Gremillion first.

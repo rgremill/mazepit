@@ -173,3 +173,5 @@ Stella's standard keys, unless you have changed them:
 Build 58, 2026-12-04. Designed by Robert Gremillion.
 
 Made with AI assistance (Claude, by Anthropic). It wrote and optimized the 6502 code, designed the maze generator, and built the tools for testing, debugging, timing and fairness checks.
+
+Free to play, share and hack, not to sell. Licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). For cartridges or other commercial use, contact Robert Gremillion.
