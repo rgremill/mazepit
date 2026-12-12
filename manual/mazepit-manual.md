@@ -8,7 +8,7 @@ For the Atari 2600 Video Computer System. One player. 4K cartridge.
 
 ## The only way out is up
 
-You are at the bottom of a pit, and the pit is full of mazes. Each one is shut by a gate, and each gate has a key lying somewhere in the halls below it. Find the key, get through the gate, and climb.
+You are at the bottom of a pit, and the pit is full of mazes. Each one is shut by a gate, and each gate has a key lying somewhere in the halls below it. The last maze of every pit hides two. Find the key, get through the gate, and climb.
 
 You are not alone down here. Something comes down through the halls looking for you, and the higher you get, the quicker it gets. Climb four mazes and you are out of the pit, with open sky over your head. Then the ground gives way and you are at the bottom of the next one.
 
@@ -52,7 +52,7 @@ You walk a space at a time. Push a new direction while you are still moving and 
 2. **Leaps.** One dot for each leap you are holding, up to three.
 3. **Lives.** One figure for each life you have left.
 4. **The key.** Walk onto it to take it.
-5. **You.** White, or yellow while you carry the key.
+5. **You.** White, orange while you hold the first of two keys, and yellow while you carry the key that opens the gate.
 6. **The creature.** Touch it and you lose a life.
 7. **The floor of your maze.** Once you climb into a maze, the one below is shut. You cannot go back under this line.
 
@@ -65,6 +65,7 @@ The walls change colour with every new maze.
 - **The mazes are made fresh each game.** Every maze has at least one way through, and never more than two.
 - **They get taller.** The first maze is 5 rows high. Each one after it is a row taller, up to 12.
 - **The gate.** The top wall of every maze is solid until you take the key. Then one or two openings appear in it.
+- **Two keys in the last maze of each pit.** Mazes 4, 8, 12 and so on need two keys. Take the first and the second appears on the other side of the maze. The gate opens only when you take the second.
 - **The key.** In the first few mazes it lies low, near where you come in. Later it can be anywhere, and when the gate has a single opening the key is on the far side of the maze from it.
 - **Going back.** The screen scrolls with you, up and down. You can go back down through the maze you are in as often as you like, but not below its floor.
 
@@ -72,7 +73,8 @@ The walls change colour with every new maze.
 
 Every four mazes make one pit.
 
-- Climb through the gate of the fourth maze and you are out. You stand in the open for a moment, and nothing can touch you.
+- The fourth maze needs two keys.
+- Climb through its gate and you are out. You stand in the open for a moment, and nothing can touch you.
 - You get **one life back**, if you have fewer than three.
 - Then you drop to the bottom of the next pit, and **MAZEPIT** is under your feet again.
 - Each pit is harder than the last.
@@ -96,8 +98,8 @@ Every four mazes make one pit.
 - **It looks for you when it lands.** Each time it lands in a hall with no opening under it, it turns toward your side of the screen and keeps going that way until a wall turns it round. It does not look again until the next time it lands.
 - **From the third pit it climbs.** If you are above it and the floor over its head is open, it comes up after you. Each creature climbs twice at most.
 - **Do not dawdle.** In any pit, if you go about eight seconds without reaching a new row, the creatures start climbing after you.
-- **The key hurries it.** While you carry the key, every creature moves faster.
-- **Getting caught.** You are caught only when the two figures actually overlap. You lose a life and go back to the bottom of the maze you are in. The key goes back where it was and the gate shuts.
+- **The key hurries it.** While you carry the key that opens the gate, every creature moves faster.
+- **Getting caught.** You are caught only when the two figures actually overlap. You lose a life and go back to the bottom of the maze you are in. The key goes back where it was and the gate shuts. In a two-key maze you keep the first key: you paid for it. Only the second goes back.
 - **A breather.** After you lose a life, no creature arrives for about two seconds.
 
 ## Leaps
@@ -117,7 +119,7 @@ A leap carries you sideways through one wall into the next hall.
 | For | Points |
 | --- | --- |
 | Each new row climbed | 1 |
-| Taking a key | 5 |
+| Taking a key (each of two, in a two-key maze) | 5 |
 | Passing a gate | 10 |
 
 Rows count only the first time you reach them. Going back down costs nothing, and climbing the same rows again after losing a life scores nothing.
@@ -149,6 +151,7 @@ When the last life is gone the screen shows **OVER** and the number of the maze 
 - **Bait it.** It turns toward your side of the screen only when it lands. Stand on one side to send it that way, then slip off to the other.
 - **Read the gate first.** Once you have the key, look for the openings in the top wall before you run for them.
 - **Fetch the key along your way out.** With a single opening in the gate, the key is on the far side of the maze. Plan one trip, not two.
+- **In a two-key maze, look again.** The second key turns up on the other side of the maze from the first. Stop and find it before you run.
 - **Keep climbing.** Standing in a corner is not safe for long. After about eight seconds the creatures come up after you.
 - **Save a leap for the long halls.** A long hall with a creature in it is the most dangerous place in the pit. A leap gets you out of one.
 - **Use the top of the pit.** Nothing can reach you while you stand in the open, and you drop into the next pit with a couple of seconds before anything arrives.
@@ -170,7 +173,7 @@ Stella's standard keys, unless you have changed them:
 
 ## About
 
-Build 59, 2026-12-12. Designed by Robert Gremillion.
+Build 60, 2026-12-12. Designed by Robert Gremillion.
 
 Made with AI assistance (Claude, by Anthropic). It wrote and optimized the 6502 code, designed the maze generator, and built the tools for testing, debugging, timing and fairness checks.
 

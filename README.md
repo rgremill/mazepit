@@ -7,7 +7,7 @@ A vertically scrolling maze game for the Atari 2600, in 4K. Climb out of the pit
 ## The game
 
 - You start at the bottom of a pit and climb through its mazes.
-- Each maze has a key. Take it and the gate at the top opens to the next maze.
+- Each maze has a key. Take it and the gate at the top opens to the next maze. The last maze of every pit has two keys.
 - You can backtrack down through the maze you are in.
 - The mazes are random every game and get longer as you go, from 5 rows up to 12.
 - Every four mazes you climb out of the pit, stand in the open for a moment, and drop into the next, harder pit.
@@ -39,7 +39,7 @@ Download `bin/mazepit.bin` and open it in [Stella](https://stella-emu.github.io/
 
 ## Version
 
-Build 59, 2026-12-12. Still in development.
+Build 60, 2026-12-12. Still in development.
 
 ## Feedback wanted
 
