@@ -170,7 +170,7 @@ Stella's standard keys, unless you have changed them:
 
 ## About
 
-Build 58, 2026-12-04. Designed by Robert Gremillion.
+Build 59, 2026-12-12. Designed by Robert Gremillion.
 
 Made with AI assistance (Claude, by Anthropic). It wrote and optimized the 6502 code, designed the maze generator, and built the tools for testing, debugging, timing and fairness checks.
 

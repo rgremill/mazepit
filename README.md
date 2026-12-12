@@ -35,11 +35,11 @@ The full instructions are in [manual/mazepit-manual.pdf](manual/mazepit-manual.p
 
 ## Running it
 
-Download `bin/mazepit.bin` and open it in [Stella](https://stella-emu.github.io/). It is a plain 4K NTSC cartridge with no extra hardware, so it should also run from a flash cartridge. It has been tested in Stella only so far.
+Download `bin/mazepit.bin` and open it in [Stella](https://stella-emu.github.io/). It is a plain 4K NTSC cartridge with no extra hardware, so it should also run from a flash cartridge. It has been tested in Stella and on a real console from a Harmony cartridge.
 
 ## Version
 
-Build 58, 2026-12-04. Still in development.
+Build 59, 2026-12-12. Still in development.
 
 ## Feedback wanted
 
